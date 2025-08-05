@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffe6eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: sans-serif;
+    overflow: hidden;
+  }
+  
+  #questionContainer {
+    position: relative;
+    width: 300px;
+    height: 300px;
+  }
+  
+  button {
+    position: absolute;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  #noBtn {
+    background-color: #ff6b6b;
+    color: white;
+    left: 50px;
+    top: 200px;
+  }
+  
+  #yesBtn {
+    background-color: #4cd137;
+    color: white;
+    right: 50px;
+    top: 200px;
+  }
+  
+  #heartLoader {
+    font-size: 50px;
+    text-align: center;
+  }
+  
+  #resultContainer {
+    display: none;
+    text-align: center;
+    font-size: 24px;
+    color: #e84118;
+  }
+  
+  #gifResult {
+    width: 200px;
+    margin-top: 20px;
+  }
+  
